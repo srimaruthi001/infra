@@ -9,7 +9,7 @@
 #
 # Run from anywhere — paths are resolved relative to this script's location.
 # =============================================================================
-
+#dummy comment to avoid flake8 E402 (module level import not at top of file)
 import os
 import subprocess
 import sys
